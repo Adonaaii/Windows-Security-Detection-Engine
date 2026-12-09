@@ -19,6 +19,8 @@ Open PowerShell on a Windows host that records Security events. Use an elevated 
 .\scripts\AttackCorrelation.ps1
 ```
 
-[See an example correlation alert](screenshots/AttackCorrelation.png) or [browse the example outputs](screenshots).
+[See the recorded no-alert output](screenshots/AttackCorrelation.png) or [browse the example outputs](screenshots).
 
 The correlation script examines the latest 100 failed-logon events. An alert is a triage lead. Stale credentials or a misconfigured service can also produce repeated failures.
+
+[Read the failed-logon validation notes](docs/failed-logon-validation.md) for the recorded run, threshold test cases and triage steps.
